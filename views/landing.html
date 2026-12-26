@@ -257,8 +257,7 @@
       grid-template-columns: repeat(2, minmax(0, 1fr));
       grid-template-areas:
         "featured featured"
-        "starter team"
-        "trial trial";
+        "starter team";
       gap: 16px;
     }
 
@@ -272,10 +271,6 @@
 
     .offer-grid .team-card {
       grid-area: team;
-    }
-
-    .offer-grid .trial-card {
-      grid-area: trial;
     }
 
     .offer-card {
@@ -300,15 +295,6 @@
       outline: 3px solid rgba(220, 38, 38, 0.16);
       outline-offset: 4px;
       box-shadow: 0 28px 68px rgba(7, 19, 63, 0.22);
-    }
-
-    .offer-card.trial-card {
-      border: 3px solid rgba(18, 183, 106, 0.72);
-      outline: 3px solid rgba(18, 183, 106, 0.16);
-      outline-offset: 4px;
-      background:
-        radial-gradient(circle at top right, rgba(18, 183, 106, .14), transparent 30%),
-        #ffffff;
     }
 
     .offer-chip {
@@ -417,15 +403,13 @@
     }
 
     .starter-card .offer-price,
-    .team-card .offer-price,
-    .trial-card .offer-price {
+    .team-card .offer-price {
       font-size: clamp(26px, 2.4vw, 42px);
       line-height: 1;
     }
 
     .starter-card .offer-price small,
-    .team-card .offer-price small,
-    .trial-card .offer-price small {
+    .team-card .offer-price small {
       display: block;
       margin-top: 6px;
       font-size: 17px;
@@ -433,14 +417,12 @@
     }
 
     .starter-card .offer-title,
-    .team-card .offer-title,
-    .trial-card .offer-title {
+    .team-card .offer-title {
       font-size: 20px;
     }
 
     .starter-card .offer-copy,
-    .team-card .offer-copy,
-    .trial-card .offer-copy {
+    .team-card .offer-copy {
       font-size: 14px;
     }
 
@@ -452,56 +434,6 @@
 
     .pricing-cards .offer-card:first-child {
       grid-column: 1 / -1;
-    }
-
-    .trial-banner {
-      padding: 30px;
-      border-radius: 24px;
-      background: #07133f;
-      color: #ffffff;
-      border: 4px solid rgba(18, 183, 106, 0.8);
-      box-shadow: 0 24px 60px rgba(7, 19, 63, 0.2);
-      outline: 3px solid rgba(18, 183, 106, 0.18);
-      outline-offset: 4px;
-    }
-
-    .trial-banner .price-label {
-      color: #9bf3bf;
-    }
-
-    .trial-banner .price {
-      color: #ffffff;
-      margin-top: 12px;
-    }
-
-    .trial-banner .price small {
-      color: #d8fce6;
-    }
-
-    .trial-banner-copy {
-      color: #d8e2f0;
-    }
-
-    .trial-banner .hero-actions {
-      margin-top: 20px;
-    }
-
-    .trial-banner .btn-light {
-      color: #07133f;
-      border-color: rgba(255, 255, 255, 0.18);
-      box-shadow: 0 12px 24px rgba(255,255,255,0.08);
-    }
-
-    .trial-banner .included-list {
-      margin-top: 22px;
-    }
-
-    .trial-banner .included-item {
-      color: #eefaf3;
-    }
-
-    .trial-banner .check {
-      background: #16c776;
     }
 
     .mini-badge {
@@ -532,11 +464,6 @@
       border: 1px solid var(--line);
       box-shadow: var(--shadow);
       overflow: hidden;
-    }
-
-    .trial-banner .btn-light {
-      color: #050b24;
-      border-color: rgba(17, 24, 39, 0.12);
     }
 
     .price-card {
@@ -850,8 +777,7 @@
         grid-template-areas:
           "featured"
           "starter"
-          "team"
-          "trial";
+          "team";
       }
 
       .feature-grid {
@@ -910,14 +836,12 @@
       }
 
       .starter-card .offer-price,
-      .team-card .offer-price,
-      .trial-card .offer-price {
+      .team-card .offer-price {
         font-size: clamp(28px, 8vw, 40px);
       }
 
       .starter-card .offer-price small,
-      .team-card .offer-price small,
-      .trial-card .offer-price small {
+      .team-card .offer-price small {
         display: inline;
         margin-top: 0;
       }
@@ -934,11 +858,6 @@
         font-size: 44px;
       }
 
-      .trial-banner {
-        padding: 24px 22px;
-        border-radius: 24px;
-      }
-
       .offer-card {
         padding: 22px;
       }
@@ -948,7 +867,6 @@
       }
 
       .hero p,
-      .trial-banner-copy,
       .section-copy,
       .feature-card p,
       .faq-card p,
@@ -966,9 +884,6 @@
         font-size: 18px;
       }
 
-      .trial-banner .price {
-        font-size: 44px;
-      }
     }
 
     /* ===== Simple Elegant Landing V2 ===== */
@@ -1151,14 +1066,13 @@
     }
 
     .offer-grid {
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      grid-template-areas: "starter featured team trial";
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-areas: "starter featured team";
       gap: 12px;
     }
 
     .offer-card,
-    .offer-card.featured,
-    .offer-card.trial-card {
+    .offer-card.featured {
       position: relative;
       overflow: hidden;
       min-height: 100%;
@@ -1204,14 +1118,6 @@
       background: linear-gradient(180deg, #f8f6ff 0%, #ffffff 42%);
     }
 
-    .offer-card.trial-card {
-      --plan-color: #e59a24;
-      --plan-soft: #fff6e6;
-      --plan-dark: #b86b05;
-      border: 1px solid #f0d39f;
-      background: linear-gradient(180deg, #fff9ed 0%, #ffffff 42%);
-    }
-
     .offer-chip,
     .offer-card.featured .offer-chip {
       align-self: flex-start;
@@ -1226,8 +1132,7 @@
 
     .offer-price,
     .starter-card .offer-price,
-    .team-card .offer-price,
-    .trial-card .offer-price {
+    .team-card .offer-price {
       margin: 17px 0 6px;
       color: var(--plan-dark, var(--ink));
       font-size: 31px;
@@ -1239,7 +1144,6 @@
     .offer-price small,
     .starter-card .offer-price small,
     .team-card .offer-price small,
-    .trial-card .offer-price small,
     .offer-card.featured .offer-price small {
       display: block;
       margin-top: 3px;
@@ -1250,8 +1154,7 @@
 
     .offer-title,
     .starter-card .offer-title,
-    .team-card .offer-title,
-    .trial-card .offer-title {
+    .team-card .offer-title {
       margin-bottom: 9px;
       color: var(--ink);
       font-size: 17px;
@@ -1260,8 +1163,7 @@
 
     .offer-copy,
     .starter-card .offer-copy,
-    .team-card .offer-copy,
-    .trial-card .offer-copy {
+    .team-card .offer-copy {
       color: var(--muted);
       font-size: 13px;
       line-height: 1.6;
@@ -1283,12 +1185,6 @@
     .offer-card .offer-link:hover {
       border-color: var(--plan-dark);
       background: var(--plan-dark);
-    }
-
-    .trial-card .offer-link {
-      border-color: var(--plan-color);
-      background: var(--plan-soft);
-      color: var(--plan-dark);
     }
 
     .offer-points {
@@ -1462,8 +1358,7 @@
       .offer-grid {
         grid-template-areas:
           "featured featured"
-          "starter team"
-          "trial trial";
+          "starter team";
       }
     }
 
@@ -1523,8 +1418,7 @@
         grid-template-areas:
           "featured"
           "starter"
-          "team"
-          "trial";
+          "team";
       }
 
       .hero-badges {
@@ -1533,7 +1427,6 @@
 
       .offer-card,
       .offer-card.featured,
-      .offer-card.trial-card,
       .feature-card,
       .step-card,
       .pricing-info,
@@ -1655,8 +1548,7 @@
 
     .offer-price,
     .starter-card .offer-price,
-    .team-card .offer-price,
-    .trial-card .offer-price {
+    .team-card .offer-price {
       font-size: 38px;
       font-weight: 900;
     }
@@ -1664,7 +1556,6 @@
     .offer-price small,
     .starter-card .offer-price small,
     .team-card .offer-price small,
-    .trial-card .offer-price small,
     .offer-card.featured .offer-price small {
       font-size: 15px;
       font-weight: 750;
@@ -1672,16 +1563,14 @@
 
     .offer-title,
     .starter-card .offer-title,
-    .team-card .offer-title,
-    .trial-card .offer-title {
+    .team-card .offer-title {
       font-size: 21px;
       font-weight: 850;
     }
 
     .offer-copy,
     .starter-card .offer-copy,
-    .team-card .offer-copy,
-    .trial-card .offer-copy {
+    .team-card .offer-copy {
       font-size: 16px;
       font-weight: 500;
     }
@@ -1744,8 +1633,7 @@
     }
 
     .btn-light,
-    .btn-wa,
-    .trial-card .offer-link {
+    .btn-wa {
       color: #000000 !important;
     }
 
@@ -1772,8 +1660,7 @@
 
       .offer-price,
       .starter-card .offer-price,
-      .team-card .offer-price,
-      .trial-card .offer-price {
+      .team-card .offer-price {
         font-size: 34px;
       }
 
@@ -1882,19 +1769,6 @@
                 <div class="offer-point"><span class="offer-check">✓</span><span>Semua fitur aktif untuk tim yang lebih ramai.</span></div>
               </div>
             </article>
-            <article class="offer-card trial-card">
-              <div class="offer-chip">Trial gratis</div>
-              <div class="offer-price">Rp0 <small>/ 3 hari</small></div>
-              <h3 class="offer-title">Coba dulu sebelum langganan</h3>
-              <p class="offer-copy">Semua fitur terbuka dulu supaya Anda bisa cek alur dashboard, AI, broadcast, dan media dengan nyaman.</p>
-              <div class="offer-actions">
-                <a class="btn btn-light offer-link" href="/login#trial">Aktifkan Trial Gratis</a>
-              </div>
-              <div class="offer-points">
-                <div class="offer-point"><span class="offer-check">✓</span><span>Harga trial tetap <strong>Rp0</strong>.</span></div>
-                <div class="offer-point"><span class="offer-check">✓</span><span>Semua fitur aktif selama masa coba.</span></div>
-              </div>
-            </article>
           </div>
         </aside>
       </div>
@@ -1943,7 +1817,7 @@
           <div class="pricing-info">
             <div class="eyebrow">Harga transparan</div>
             <h2>Pilih paket bulanan yang paling pas.</h2>
-            <p>Semua paket berisi fitur lengkap InstaBlast Pro. Bedanya hanya jumlah nomor WhatsApp yang aktif. Trial <strong>Rp0</strong> tetap tersedia untuk Anda yang ingin mencoba dulu.</p>
+            <p>Semua paket berisi fitur lengkap InstaBlast Pro. Bedanya hanya jumlah nomor WhatsApp yang aktif.</p>
             <div class="hero-actions">
               <a class="btn btn-checkout" href="https://www.azkazamdigital.com/order/instablast-getway-100rb" target="_blank" rel="noopener noreferrer">
                 <span class="btn-icon" aria-hidden="true">
@@ -1955,7 +1829,6 @@
                 </span>
                 Ambil Paket 3 Nomor
               </a>
-              <a class="btn btn-light" href="/login#trial">Coba Trial Rp0</a>
               <a class="btn btn-light" href="/login">Login Panel</a>
             </div>
           </div>
