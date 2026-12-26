@@ -1370,6 +1370,7 @@ function switchTab(tab) {
     loadWAGroups();
     loadChatHistory();
   }
+  if (paneTab === 'gmaps') loadGmapsFrame();
   if (paneTab === 'warming') {
     loadAccounts();
     loadWarmingSettings();
@@ -1404,6 +1405,22 @@ function switchTab(tab) {
 function openGuidePage() {
   closeSidebar();
   window.location.href = '/panduan';
+}
+
+// ===== Scrape Google Maps (embed) =====
+const GMAPS_EMBED_URL = 'https://gmaps.azkazamdigital.com/';
+
+function loadGmapsFrame(force = false) {
+  const frame = $('gmapsFrame');
+  if (!frame) return;
+  const url = frame.dataset.src || GMAPS_EMBED_URL;
+  if (force || !frame.getAttribute('src')) {
+    frame.src = url;
+  }
+}
+
+function reloadGmapsFrame() {
+  loadGmapsFrame(true);
 }
 
 // ===== WebSocket =====

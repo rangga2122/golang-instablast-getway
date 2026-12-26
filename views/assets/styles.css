@@ -4474,3 +4474,34 @@ select {
     max-width: min(280px, 86vw) !important;
   }
 }
+
+/* ===== Scrape Google Maps (embed) ===== */
+.gmaps-embed-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.gmaps-embed-card {
+  padding: 0;
+  overflow: hidden;
+  border-radius: 18px;
+  background: #0f172a;
+}
+
+.gmaps-embed-frame {
+  display: block;
+  width: 100%;
+  height: calc(100vh - 250px);
+  min-height: 620px;
+  border: 0;
+  background: #f4f5f7;
+}
+
+@media (max-width: 720px) {
+  .gmaps-embed-frame {
+    height: 78vh;
+    min-height: 520px;
+  }
+}

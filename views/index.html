@@ -95,6 +95,12 @@
           </span>
           <span class="nav-label">Tools</span>
         </button>
+        <button class="nav-item" data-tab="gmaps" onclick="switchTab('gmaps')">
+          <span class="nav-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 21s7-5.9 7-11a7 7 0 1 0-14 0c0 5.1 7 11 7 11Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="1.7"/></svg>
+          </span>
+          <span class="nav-label">Scrape Google Maps</span>
+        </button>
         <button class="nav-item" data-tab="warming" onclick="switchTab('warming')">
           <span class="nav-icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none"><path d="M12.4 2.8c.7 2-.2 3.3-1.2 4.4-.9 1-1.9 2.1-1.9 3.8 0 1.9 1.4 3.3 3.2 3.3 2.6 0 4.2-2 4.2-4.8 0-1.8-.8-3.4-2.1-4.9 3.5 1.2 5.8 4.1 5.8 7.8 0 4.6-3.5 8-8.4 8-4.5 0-7.9-3.2-7.9-7.5 0-3.4 2-6.1 5.4-8 .2 1.5-.2 2.4-.7 3.1-.4.6-.8 1.2-.8 2.1 0 1.1.8 1.9 1.9 1.9 1.8 0 2.8-1.5 2.8-3.4 0-1.7-.8-3.1-2.3-4.8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
@@ -672,6 +678,23 @@
             <div class="card"><div class="feature-badge">Scrape Riwayat Chat</div><div class="hint">Mengambil riwayat chat personal dari history sync dan kontak akun aktif, mengikuti pola aplikasi desktop.</div><div class="btn-row"><button class="btn btn-primary btn-sm" onclick="loadChatHistory()">Scrape Riwayat</button><button class="btn btn-secondary btn-sm" id="copyHistoryBtn" onclick="copyChatHistory()">Salin Semua</button><button class="btn btn-secondary btn-sm" onclick="clearChatHistory()">Bersihkan</button></div><div id="historyScrapeStatus" class="status-text"></div><textarea id="historyOutput" placeholder="Hasil scrape riwayat chat..." readonly style="display:none;margin-top:8px;font-family:monospace;font-size:13px;" rows="7"></textarea></div>
           </div>
           <div class="column"><div class="card"><div class="feature-badge">Grup WhatsApp</div><div class="hint">Lihat daftar grup pada akun aktif dan scrape nomor member group.</div><div class="btn-row"><button class="btn btn-primary btn-sm" onclick="loadWAGroups()">Muat Daftar Grup</button></div><select id="waGroupList" style="margin-top:8px;"><option value="">Klik tombol di atas...</option></select><div class="btn-row" style="margin-top:8px;"><button class="btn btn-primary btn-sm" onclick="scrapeGroupMembers()">Ambil Anggota</button><button class="btn btn-secondary btn-sm" id="copyGroupBtn" onclick="copyGroupMembers()">Salin Semua</button></div><div id="groupScrapeStatus" class="status-text"></div><textarea id="groupMembersOutput" placeholder="Hasil scrape anggota grup..." readonly style="display:none;margin-top:8px;" rows="7"></textarea></div></div>
+        </div>
+      </div>
+
+      <div class="tab-pane" id="tab-gmaps">
+        <div class="page-header">
+          <div>
+            <div class="page-eyebrow">Google Maps Scraper</div>
+            <h1 class="page-title">Scrape Google Maps</h1>
+            <p class="page-subtitle">Cari tempat atau bisnis di Google Maps berdasarkan kata kunci, lalu unduh hasilnya sebagai CSV.</p>
+          </div>
+          <div class="page-actions gmaps-embed-actions">
+            <button class="btn btn-secondary" type="button" onclick="reloadGmapsFrame()">Muat Ulang</button>
+            <a class="btn btn-primary" href="https://gmaps.azkazamdigital.com/" target="_blank" rel="noopener noreferrer">Buka di Tab Baru</a>
+          </div>
+        </div>
+        <div class="card gmaps-embed-card">
+          <iframe id="gmapsFrame" class="gmaps-embed-frame" title="Scrape Google Maps" data-src="https://gmaps.azkazamdigital.com/"></iframe>
         </div>
       </div>
 
